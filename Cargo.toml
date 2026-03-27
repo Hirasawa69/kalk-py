@@ -1,0 +1,16 @@
+[package]
+name = "kalk-py"
+version = "0.1.0"
+edition = "2024"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+[lib]
+name = "kalk"
+crate-type = ["cdylib"]
+
+[dependencies]
+kalk = "3.2.2"
+pyo3 = { version = "0.28.2" }
+
+[patch.crates-io]
+kalk = { git = "https://github.com/Hirasawa69/kalker" }
